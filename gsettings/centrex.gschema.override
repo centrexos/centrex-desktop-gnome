@@ -1,0 +1,85 @@
+# CentrexOS GNOME gsettings overrides
+# Installed to /usr/share/glib-2.0/schemas/30_centrexos.gschema.override
+# Run `glib-compile-schemas /usr/share/glib-2.0/schemas/` after install.
+
+[org.gnome.desktop.interface]
+color-scheme = 'prefer-dark'
+gtk-theme = 'adw-gtk3-dark'
+icon-theme = 'Papirus-Dark'
+cursor-theme = 'Adwaita'
+font-name = 'Noto Sans 11'
+document-font-name = 'Noto Sans 11'
+monospace-font-name = 'Hack 11'
+clock-show-seconds = false
+clock-show-weekday = true
+show-battery-percentage = true
+enable-animations = true
+toolkit-accessibility = false
+
+[org.gnome.desktop.wm.preferences]
+button-layout = ':minimize,maximize,close'
+titlebar-font = 'Noto Sans Bold 11'
+theme = 'Adwaita-dark'
+num-workspaces = 4
+focus-mode = 'click'
+
+[org.gnome.desktop.background]
+picture-uri = 'file:///usr/share/backgrounds/centrexos/default.jpg'
+picture-uri-dark = 'file:///usr/share/backgrounds/centrexos/default.jpg'
+picture-options = 'zoom'
+primary-color = '#1a1b26'
+
+[org.gnome.desktop.screensaver]
+picture-uri = 'file:///usr/share/backgrounds/centrexos/default.jpg'
+lock-delay = 300
+lock-enabled = true
+
+[org.gnome.desktop.privacy]
+report-technical-problems = false
+send-software-usage-stats = false
+remove-old-temp-files = true
+remove-old-trash-files = true
+
+[org.gnome.desktop.session]
+idle-delay = 600
+
+[org.gnome.mutter]
+center-new-windows = true
+dynamic-workspaces = false
+workspaces-only-on-primary = true
+experimental-features = @as []
+
+[org.gnome.shell]
+favorite-apps = ['firefox.desktop', 'org.gnome.Nautilus.desktop', 'org.gnome.Terminal.desktop', 'code.desktop', 'org.gnome.Settings.desktop']
+enabled-extensions = ['user-theme@gnome-shell-extensions.gcampax.github.com', 'dash-to-dock@micxgx.gmail.com', 'appindicatorsupport@rgcjonas.gmail.com', 'blur-my-shell@aunetx']
+
+[org.gnome.shell.extensions.user-theme]
+name = 'Adwaita-dark'
+
+[org.gnome.shell.extensions.dash-to-dock]
+dock-position = 'BOTTOM'
+dash-max-icon-size = 44
+show-trash = true
+show-mounts = false
+autohide = true
+intellihide = true
+animation-time = 0.2
+background-opacity = 0.8
+
+[org.gnome.Terminal.Legacy.Settings]
+theme-variant = 'dark'
+new-terminal-mode = 'tab'
+
+[org.gnome.nautilus.preferences]
+default-folder-viewer = 'icon-view'
+show-hidden-files = false
+sort-directories-first = true
+
+[org.gnome.settings-daemon.plugins.power]
+sleep-inactive-ac-timeout = 3600
+sleep-inactive-battery-timeout = 900
+power-button-action = 'interactive'
+
+[org.gnome.settings-daemon.plugins.color]
+night-light-enabled = true
+night-light-temperature = 4500

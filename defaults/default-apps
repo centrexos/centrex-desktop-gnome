@@ -1,0 +1,47 @@
+# CentrexOS GNOME default application associations
+# Applied via xdg-mime and update-alternatives
+
+[Default Applications]
+# Web browser
+x-scheme-handler/http=firefox.desktop
+x-scheme-handler/https=firefox.desktop
+x-scheme-handler/ftp=firefox.desktop
+text/html=firefox.desktop
+
+# Email
+x-scheme-handler/mailto=thunderbird.desktop
+
+# File manager
+inode/directory=org.gnome.Nautilus.desktop
+inode/directory-normal=org.gnome.Nautilus.desktop
+
+# Text editor
+text/plain=org.gnome.gedit.desktop
+text/x-readme=org.gnome.gedit.desktop
+
+# Image viewer
+image/jpeg=org.gnome.eog.desktop
+image/png=org.gnome.eog.desktop
+image/gif=org.gnome.eog.desktop
+image/bmp=org.gnome.eog.desktop
+image/svg+xml=org.gnome.eog.desktop
+image/webp=org.gnome.eog.desktop
+
+# Video player
+video/mp4=org.gnome.Totem.desktop
+video/webm=org.gnome.Totem.desktop
+video/x-matroska=org.gnome.Totem.desktop
+video/mpeg=org.gnome.Totem.desktop
+video/ogg=org.gnome.Totem.desktop
+
+# Archive
+application/zip=org.gnome.FileRoller.desktop
+application/x-tar=org.gnome.FileRoller.desktop
+application/x-compressed-tar=org.gnome.FileRoller.desktop
+application/x-7z-compressed=org.gnome.FileRoller.desktop
+
+# PDF
+application/pdf=org.gnome.Evince.desktop
+
+# Terminal
+x-scheme-handler/terminal=org.gnome.Terminal.desktop

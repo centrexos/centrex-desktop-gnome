@@ -1,0 +1,49 @@
+# CentrexOS GNOME desktop package list
+# Format: <apt-name>  <dnf-name>  <flatpak-id>  [# comment]
+
+# ─── Core GNOME shell ─────────────────────────────────────────────────────
+gnome-shell                gnome-shell               -
+gnome-shell-extensions     gnome-shell-extensions    -
+gnome-session              gnome-session             -
+gnome-settings-daemon      gnome-settings-daemon     -
+gnome-control-center       gnome-control-center      -
+gnome-tweaks               gnome-tweaks              -
+gnome-software             gnome-software            -
+
+# ─── Display Manager ──────────────────────────────────────────────────────
+gdm3                       gdm                       -
+
+# ─── File Manager ─────────────────────────────────────────────────────────
+nautilus                   nautilus                  org.gnome.Nautilus
+
+# ─── Terminal ─────────────────────────────────────────────────────────────
+gnome-terminal             gnome-terminal            org.gnome.Terminal
+
+# ─── Text Editor ──────────────────────────────────────────────────────────
+gedit                      gedit                     org.gnome.gedit
+
+# ─── Archive Manager ──────────────────────────────────────────────────────
+file-roller                file-roller               org.gnome.FileRoller
+
+# ─── Image Viewer ─────────────────────────────────────────────────────────
+eog                        eog                       org.gnome.eog
+
+# ─── System Monitor ───────────────────────────────────────────────────────
+gnome-system-monitor       gnome-system-monitor      org.gnome.SystemMonitor
+
+# ─── Themes & Icons ───────────────────────────────────────────────────────
+adw-gtk3                   adw-gtk3                  -
+papirus-icon-theme         papirus-icon-theme        -
+
+# ─── Fonts ────────────────────────────────────────────────────────────────
+fonts-noto                 google-noto-fonts         -
+fonts-noto-mono            google-noto-mono-fonts    -
+fonts-hack                 google-hack-fonts         -
+
+# ─── Accessibility ────────────────────────────────────────────────────────
+gnome-accessibility         gnome-accessibility       -
+orca                        orca                      org.gnome.Orca
+
+# ─── Media ────────────────────────────────────────────────────────────────
+totem                       totem                     org.gnome.Totem
+eog                         eog                       -

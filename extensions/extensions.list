@@ -1,0 +1,23 @@
+# CentrexOS GNOME Shell extensions
+# Format: <extension-uuid>  <source>  <description>
+
+# System tray / app indicators
+appindicatorsupport@rgcjonas.gmail.com      extensions.gnome.org   AppIndicator & KStatusNotifierItem support
+
+# Dash customisation
+dash-to-dock@micxgx.gmail.com              extensions.gnome.org   Dock for GNOME Shell
+
+# Blur effects
+blur-my-shell@aunetx                        extensions.gnome.org   Blur the GNOME Shell UI components
+
+# User themes
+user-theme@gnome-shell-extensions.gcampax.github.com  system  Load shell themes from user directory
+
+# System resource monitor
+Resource_Monitor@Ory0n                     extensions.gnome.org   CPU, RAM, disk, network in the top bar
+
+# Clipboard history
+clipboard-indicator@tudmotu.com            extensions.gnome.org   Clipboard manager with history
+
+# Night light slider (quick toggle in top bar)
+nightthemeswitcher@romainvigier.fr         extensions.gnome.org   Switch theme with the night light schedule
